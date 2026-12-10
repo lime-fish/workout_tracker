@@ -6,6 +6,7 @@ import LoginView from '@/views/LoginView.vue'
 import RegisterView from '@/views/RegisterView.vue'
 import DirectoryView from '@/views/DirectoryView.vue'
 import ProgramsView from '@/views/ProgramsView.vue'
+import DiaryView from '@/views/DiaryView.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -14,6 +15,7 @@ const router = createRouter({
     { path: '/', redirect: '/diary' },
     { path: '/login', component: LoginView, meta: { public: true } },
     { path: '/register', component: RegisterView, meta: { public: true } },
+        { path: '/diary', component: DiaryView },
     { path: '/directory', component: DirectoryView },
     { path: '/programs', component: ProgramsView },
   ],

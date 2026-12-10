@@ -8,10 +8,12 @@ from fastapi.staticfiles import StaticFiles
 from app.database import Base, engine
 from app.openapi_docs import API_DESCRIPTION, OPENAPI_TAGS
 from app.routers import (
-    auth
+    auth,
     exercises,
+    favorites,
     muscle_groups,
     plans,
+    workouts,
 )
 from app.seed import seed_db
 
@@ -36,7 +38,9 @@ app.include_router(auth.router)
 app.include_router(auth.profile_router)
 app.include_router(muscle_groups.router)
 app.include_router(plans.router)
+app.include_router(workouts.router)
 app.include_router(exercises.router)
+app.include_router(favorites.router)
 
 
 @app.get(
