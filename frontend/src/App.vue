@@ -9,6 +9,8 @@
 
 <script setup>
 import { useRoute } from 'vue-router'
+import AppHeader from './components/AppHeader.vue'
+import ToastList from './components/ToastList.vue'
 
 const route = useRoute()
 </script>
