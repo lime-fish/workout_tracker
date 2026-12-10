@@ -4,6 +4,7 @@ import { useAuth } from '@/stores/auth'
 
 import LoginView from '@/views/LoginView.vue'
 import RegisterView from '@/views/RegisterView.vue'
+import DirectoryView from '@/views/DirectoryView.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -12,6 +13,7 @@ const router = createRouter({
     { path: '/', redirect: '/diary' },
     { path: '/login', component: LoginView, meta: { public: true } },
     { path: '/register', component: RegisterView, meta: { public: true } },
+    { path: '/directory', component: DirectoryView },
   ],
 })
 
