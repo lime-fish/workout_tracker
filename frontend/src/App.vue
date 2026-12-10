@@ -1,0 +1,14 @@
+<template>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <AppHeader v-if="!route.meta.public" />
+  <main id="main-content" tabindex="-1">
+    <RouterView />
+  </main>
+  <ToastList />
+</template>
+
+<script setup>
+import { useRoute } from 'vue-router'
+
+const route = useRoute()
+</script>
