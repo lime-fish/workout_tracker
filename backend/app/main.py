@@ -8,6 +8,8 @@ from fastapi.staticfiles import StaticFiles
 from app.database import Base, engine
 from app.openapi_docs import API_DESCRIPTION, OPENAPI_TAGS
 from app.routers import (
+    achievements,
+    analytics,
     auth,
     exercises,
     favorites,
@@ -33,7 +35,8 @@ app = FastAPI(
     openapi_tags=OPENAPI_TAGS,
 )
 
-
+app.include_router(analytics.router)
+app.include_router(achievements.router)
 app.include_router(auth.router)
 app.include_router(auth.profile_router)
 app.include_router(muscle_groups.router)
